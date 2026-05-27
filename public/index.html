@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD Contactos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>CRUD de Contactos</h1>
+<input type="hidden" id="idContacto">
+    <form id="formContacto">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="text" id="telefono" placeholder="Teléfono" required>
+        <input type="email" id="correo" placeholder="Correo" required>
+        <button type="submit" id="btnGuardar">Agregar contacto</button>
+    </form>
+
+    <h2>Lista de contactos</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Teléfono</th>
+                <th>Correo</th>
+                <th>Acción</th>
+            </tr>
+        </thead>
+        <tbody id="tablaContactos"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>
